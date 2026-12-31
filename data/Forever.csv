@@ -43,7 +43,7 @@ Druid,Ferocious Bite,32,2,22568,,
 Druid,Ferocious Bite,40,3,22827,,
 Druid,Ferocious Bite,48,4,22828,,
 Druid,Ferocious Bite,56,5,22829,,
-Druid,Ferocious Bite,60,6,31018,,
+Druid,Ferocious Bite,60,6,31018,No,Coming from AQ20/Naxx
 Druid,Frenzied Regeneration,36,1,22842,No,Only 1 Rank
 Druid,Gift of the Wild,50,1,21849,,
 Druid,Gift of the Wild,60,2,21850,,
@@ -521,7 +521,7 @@ Mage,Frost Ward,22,1,6143,,
 Mage,Frost Ward,32,2,8461,,
 Mage,Frost Ward,42,3,8462,,
 Mage,Frost Ward,52,4,10177,,
-Mage,Frost Ward,60,5,28609,,
+Mage,Frost Ward,60,5,28609,No,Coming from AQ20/Naxx
 Mage,Frostbolt,4,1,116,No,OK To Use Rank 1
 Mage,Frostbolt,8,2,205,,
 Mage,Frostbolt,14,3,837,,
@@ -654,9 +654,9 @@ Paladin,Frost Resistance Aura,44,2,19897,,
 Paladin,Frost Resistance Aura,56,3,19898,,
 Paladin,Greater Blessing of Kings,60,,25898,No,Only 1 Rank
 Paladin,Greater Blessing of Might,52,1,25782,,
-Paladin,Greater Blessing of Might,60,2,25916,,
+Paladin,Greater Blessing of Might,60,2,25916,No,Coming from AQ20/Naxx
 Paladin,Greater Blessing of Wisdom,54,1,25894,,
-Paladin,Greater Blessing of Wisdom,60,2,25918,,
+Paladin,Greater Blessing of Wisdom,60,2,25918,No,Coming from AQ20/Naxx
 Paladin,Hammer of Justice,8,1,853,,
 Paladin,Hammer of Justice,24,2,5588,,
 Paladin,Hammer of Justice,40,3,5589,,
@@ -1033,7 +1033,7 @@ Rogue,Eviscerate,32,5,8623,,
 Rogue,Eviscerate,40,6,8624,,
 Rogue,Eviscerate,48,7,11299,,
 Rogue,Eviscerate,56,8,11300,,
-Rogue,Eviscerate,60,9,31016,,
+Rogue,Eviscerate,60,9,31016,No,Coming from AQ20/Naxx
 Rogue,Expose Armor,14,1,8647,,
 Rogue,Expose Armor,26,2,8649,,
 Rogue,Expose Armor,36,3,8650,,
@@ -1155,7 +1155,7 @@ Shaman,Flame Shock,18,2,8052,,
 Shaman,Flame Shock,28,3,8053,,
 Shaman,Flame Shock,40,4,10447,,
 Shaman,Flame Shock,52,5,10448,,
-Shaman,Flame Shock,60,6,29228,,
+Shaman,Flame Shock,60,6,29228,No,Coming from AQ20/Naxx
 Shaman,Flametongue Totem,28,1,8227,,
 Shaman,Flametongue Totem,38,2,8249,,
 Shaman,Flametongue Totem,48,3,10526,,
@@ -1440,7 +1440,7 @@ Warlock,Shadow Bolt,60,10,25307,No,Coming from AQ20
 Warlock,Shadow Ward,32,1,6229,,
 Warlock,Shadow Ward,42,2,11739,,
 Warlock,Shadow Ward,52,3,11740,,
-Warlock,Shadow Ward,60,4,28610,,
+Warlock,Shadow Ward,60,4,28610,No,Coming from AQ20/Naxx
 Warlock,Shadowburn,20,1,17877,,
 Warlock,Shadowburn,24,2,18867,,
 Warlock,Shadowburn,32,3,18868,,
